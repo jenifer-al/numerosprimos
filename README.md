@@ -1,0 +1,2 @@
+# numerosprimos
+ejercicio números primos
